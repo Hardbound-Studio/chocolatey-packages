@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>notelocal</id>
+    <version>0.1.16</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/notelocal</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>Notelocal</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://hardboundstudio.com/apps/notelocal/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/notelocal.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://hardboundstudio.com/apps/notelocal/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>file-sharing hardbound-studio lan local-network messaging notelocal notes</tags>
+    <summary>A private thread for devices</summary>
+    <description>Notelocal is a private thread between your own devices on the same local network. It carries text, links and files, with no account and no server.</description>
+    <releaseNotes>https://hardboundstudio.com/apps/notelocal/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>issuedoc</id>
+    <version>0.1.0</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/issuedoc</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>Issue Doc</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://issuedoc.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/issuedoc.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://issuedoc.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>certificate documents hardbound-studio invoice issuedoc letterhead pdf</tags>
+    <summary>Letters, certificates and invoices on your letterhead, with the issued PDF as the record.</summary>
+    <description>Issue Doc is a desktop app for issuing letters, certificates, invoices and other documents on your letterhead. It has no account, no login and no server of ours. Your records are kept in a local database on your computer, and every PDF you issue is an ordinary file in the folder it is saved to.</description>
+    <releaseNotes>https://issuedoc.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

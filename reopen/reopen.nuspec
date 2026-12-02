@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>reopen</id>
+    <version>0.2.15</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/reopen</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>Reopen</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://reopenpdf.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/reopen.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://reopenpdf.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>converter hardbound-studio pdf pdf-to-excel pdf-to-word reopen tables</tags>
+    <summary>PDF to Excel and Word, with the printed totals checked.</summary>
+    <description>Reopen converts digital PDFs to Excel and Word, one file or a folder at a time. It sums each column it extracts and compares the result with the total the PDF printed, so a wrong extraction shows up instead of passing quietly. Reopen doesn't upload or send your documents anywhere.</description>
+    <releaseNotes>https://reopenpdf.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

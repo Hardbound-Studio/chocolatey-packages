@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>leaserail</id>
+    <version>0.2.0</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/leaserail</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>LeaseRail</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://leaserail.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/leaserail.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://leaserail.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>contracts data-extraction hardbound-studio lease leaserail pdf real-estate tenancy</tags>
+    <summary>Turn a folder of tenancy contracts into clean data.</summary>
+    <description>LeaseRail reads tenancy contract PDFs in bulk, up to 200 per batch, and gives you verified, structured data on parties, dates, amounts and terms. It works with English-language contracts wherever they come from, and handles Arabic equally by design where you need it.</description>
+    <releaseNotes>https://leaserail.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

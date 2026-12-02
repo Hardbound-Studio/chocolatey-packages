@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>capkb</id>
+    <version>0.5.0</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/capkb</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>CapKB</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://capkb.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/capkb.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://capkb.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>capkb compress hardbound-studio heic image-compression images jpeg</tags>
+    <summary>Compress images in bulk to a kilobyte limit, on your computer.</summary>
+    <description>CapKB compresses images to a size you set, under 100 KB or a 20 to 50 KB range, at the best quality that fits, one file or a hundred. It reads iPhone HEIC, drops EXIF as it re-encodes, and does the whole job on your PC or Mac, without an account, an upload or a watermark.</description>
+    <releaseNotes>https://capkb.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

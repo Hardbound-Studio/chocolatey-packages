@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sortbook</id>
+    <version>1.0.9</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/sortbook</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>Sortbook</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://sortbook.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/sortbook.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://sortbook.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>automation file-organizer files folders hardbound-studio rules sortbook</tags>
+    <summary>Sorts the files in the folders you choose, by the rules you set.</summary>
+    <description>Sortbook keeps the folders you choose tidy using recipes you switch on in one click. Each recipe is an ordinary rule underneath, so you can open it, repoint it and change it in plain language. Sortbook moves files to staging instead of deleting them, and each action has its own undo.</description>
+    <releaseNotes>https://sortbook.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

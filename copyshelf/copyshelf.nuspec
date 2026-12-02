@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>copyshelf</id>
+    <version>0.3.5</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/copyshelf</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>CopyShelf</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://copyshelf.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/copyshelf.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://copyshelf.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>clipboard clipboard-history clipboard-manager copyshelf hardbound-studio productivity</tags>
+    <summary>A clipboard manager that sorts what you copy into tabs: text, images, links and files.</summary>
+    <description>A clipboard manager that keeps text, images, links and files in four separate tabs instead of one jumbled list. You set how much each tab keeps, by item count or megabytes, and which tabs survive a restart. CopyShelf has no account, cloud or telemetry.</description>
+    <releaseNotes>https://copyshelf.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

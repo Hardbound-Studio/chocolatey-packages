@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>dictiq</id>
+    <version>0.5.0</version>
+    <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/dictiq</packageSourceUrl>
+    <owners>hardboundstudio</owners>
+    <title>Dictiq</title>
+    <authors>Hardbound Studio</authors>
+    <projectUrl>https://dictiq.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Hardbound-Studio/chocolatey-packages@main/icons/dictiq.png</iconUrl>
+    <copyright>Copyright (c) 2026 Hardbound Studio</copyright>
+    <licenseUrl>https://hardboundstudio.com/eula/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://dictiq.app/</docsUrl>
+    <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
+    <tags>arabic dictation dictiq hardbound-studio speech-to-text transcription urdu voice-typing</tags>
+    <summary>Dictation for Windows that runs on your PC.</summary>
+    <description>Dictiq turns speech into text anywhere you can type, and runs locally by default. English, Spanish, French, Arabic, Urdu and Hindi. English is free.</description>
+    <releaseNotes>https://dictiq.app/changelog/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
