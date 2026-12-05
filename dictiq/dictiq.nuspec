@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>dictiq</id>
-    <version>0.5.0</version>
+    <version>0.5.1</version>
     <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/dictiq</packageSourceUrl>
     <owners>hardboundstudio</owners>
     <title>Dictiq</title>
@@ -16,7 +16,7 @@
     <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
     <tags>arabic dictation dictiq hardbound-studio speech-to-text transcription urdu voice-typing</tags>
     <summary>Dictation for Windows that runs on your PC.</summary>
-    <description>Dictiq turns speech into text anywhere you can type, and runs locally by default. English, Spanish, French, Arabic, Urdu and Hindi. English is free.</description>
+    <description>Dictiq turns speech into text anywhere you can type, and runs locally by default. English, Spanish, French, Arabic, Urdu and Hindi. English is free; Spanish, French, Arabic, Urdu and Hindi need a one-time Dictiq licence.</description>
     <releaseNotes>https://dictiq.app/changelog/</releaseNotes>
   </metadata>
   <files>
