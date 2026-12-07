@@ -16,7 +16,7 @@
     <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
     <tags>contracts data-extraction hardbound-studio lease leaserail pdf real-estate tenancy</tags>
     <summary>Turn a folder of tenancy contracts into clean data.</summary>
-    <description>LeaseRail reads tenancy contract PDFs in bulk, up to 200 per batch, and gives you verified, structured data on parties, dates, amounts and terms. It works with English-language contracts wherever they come from, and handles Arabic equally by design where you need it.</description>
+    <description>LeaseRail reads tenancy contract PDFs in bulk, up to 200 per batch, and gives you verified, structured data on parties, dates, amounts and terms. It works with English-language contracts wherever they come from, and handles Arabic equally by design where you need it. Every feature is included, three documents at a time; one purchase removes the limit. LeaseRail's interface is in English, Arabic, Spanish and French.</description>
     <releaseNotes>https://leaserail.app/changelog/</releaseNotes>
   </metadata>
   <files>

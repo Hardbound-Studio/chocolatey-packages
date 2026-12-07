@@ -16,7 +16,7 @@
     <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
     <tags>converter hardbound-studio pdf pdf-to-excel pdf-to-word reopen tables</tags>
     <summary>PDF to Excel and Word, with the printed totals checked.</summary>
-    <description>Reopen converts digital PDFs to Excel and Word, one file or a folder at a time. It sums each column it extracts and compares the result with the total the PDF printed, so a wrong extraction shows up instead of passing quietly. Reopen doesn't upload or send your documents anywhere.</description>
+    <description>Reopen converts digital PDFs to Excel and Word, one file or a folder at a time. It sums each column it extracts and compares the result with the total the PDF printed, so a wrong extraction shows up instead of passing quietly. Reopen doesn't upload or send your documents anywhere. Reopen is commercial software. Reopen converts with every check for 30 days from the day you install. After that, a purchase from the Reopen website keeps it converting.</description>
     <releaseNotes>https://reopenpdf.app/changelog/</releaseNotes>
   </metadata>
   <files>

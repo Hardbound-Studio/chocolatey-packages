@@ -16,7 +16,7 @@
     <bugTrackerUrl>https://hardboundstudio.com/contact/</bugTrackerUrl>
     <tags>clipboard clipboard-history clipboard-manager copyshelf hardbound-studio productivity</tags>
     <summary>A clipboard manager that sorts what you copy into tabs: text, images, links and files.</summary>
-    <description>A clipboard manager that keeps text, images, links and files in four separate tabs instead of one jumbled list. You set how much each tab keeps, by item count or megabytes, and which tabs survive a restart. CopyShelf has no account, cloud or telemetry.</description>
+    <description>A clipboard manager that keeps text, images, links and files in four separate tabs instead of one jumbled list. You set how much each tab keeps, by item count or megabytes, and which tabs survive a restart. CopyShelf has no account, cloud or telemetry. CopyShelf is commercial software. Every feature works for 30 days, and a licence key keeps it working after that. No subscription.</description>
     <releaseNotes>https://copyshelf.app/changelog/</releaseNotes>
   </metadata>
   <files>
