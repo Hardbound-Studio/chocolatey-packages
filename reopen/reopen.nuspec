@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>reopen</id>
-    <version>0.2.16</version>
+    <version>0.2.17</version>
     <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/reopen</packageSourceUrl>
     <owners>hardboundstudio</owners>
     <title>Reopen</title>
