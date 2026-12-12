@@ -1,0 +1,61 @@
+name: Install and uninstall test
+
+# Installs each package with real Chocolatey on a clean Windows machine, then uninstalls it,
+# and fails if the app is still there. It never pushes a package anywhere.
+on:
+  pull_request:
+    paths: ['**.ps1', '**.nuspec', '.github/workflows/test-packages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { id: sortbook, display: Sortbook }
+          - { id: copyshelf, display: CopyShelf }
+          - { id: reopen, display: Reopen }
+          - { id: issuedoc, display: Issue Doc }
+    env:
+      ID: ${{ matrix.id }}
+      DISPLAY_NAME: ${{ matrix.display }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install, uninstall, check
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          function Get-AppKeys {
+            $roots = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*',
+                     'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*',
+                     'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*'
+            @(Get-ItemProperty $roots -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like "$env:DISPLAY_NAME*" })
+          }
+          # Chocolatey's own fallback can remove an app when the script does not. Off, so the script is what is tested.
+          choco feature disable --name=autoUninstaller | Out-Host
+          choco pack "$env:ID\$env:ID.nuspec" --outputdirectory "$env:RUNNER_TEMP\pkg" | Out-Host
+          if ($LASTEXITCODE) { throw "pack failed: $LASTEXITCODE" }
+          if ((Get-AppKeys).Count -ne 0) { throw 'the app is on this machine before the test' }
+
+          choco install $env:ID --source "$env:RUNNER_TEMP\pkg" --yes --no-progress | Out-Host
+          if ($LASTEXITCODE) { throw "install failed: $LASTEXITCODE" }
+          $keys = Get-AppKeys
+          if ($keys.Count -ne 1) { throw "after install: $($keys.Count) uninstall entries, expected 1" }
+          $exe = $keys[0].UninstallString -replace '"', ''
+          if (-not (Test-Path $exe)) { throw "after install: $exe is missing" }
+          Write-Host "INSTALLED $($keys[0].DisplayName) $($keys[0].DisplayVersion) at $(Split-Path $exe)"
+
+          choco uninstall $env:ID --yes | Out-Host
+          $code = $LASTEXITCODE
+          # An NSIS uninstaller hands over to a copy of itself and returns, so give it a minute.
+          for ($i = 0; $i -lt 30 -and ((Get-AppKeys).Count -or (Test-Path $exe)); $i++) { Start-Sleep 2 }
+          if ($code) { throw "uninstall failed: $code" }
+          if ((Get-AppKeys).Count) { throw 'STILL INSTALLED: the uninstall entry is still in the registry' }
+          if (Test-Path $exe) { throw "STILL INSTALLED: $exe is still there" }
+          Write-Host "REMOVED $env:DISPLAY_NAME"
