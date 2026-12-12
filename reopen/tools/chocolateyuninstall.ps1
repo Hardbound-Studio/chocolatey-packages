@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 
-[array]$key = Get-UninstallRegistryKey -SoftwareName 'Reopen*'
+$key = Get-UninstallRegistryKey -SoftwareName 'Reopen*'
 if ($key.Count -eq 1) {
   $key | ForEach-Object {
     $file = ($_.UninstallString -replace '"', '')
