@@ -22,6 +22,7 @@ jobs:
           - { id: copyshelf, display: CopyShelf }
           - { id: reopen, display: Reopen }
           - { id: issuedoc, display: Issue Doc }
+          - { id: notelocal, display: Notelocal }
     env:
       ID: ${{ matrix.id }}
       DISPLAY_NAME: ${{ matrix.display }}
