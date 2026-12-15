@@ -23,6 +23,7 @@ jobs:
           - { id: reopen, display: Reopen }
           - { id: issuedoc, display: Issue Doc }
           - { id: notelocal, display: Notelocal }
+          - { id: dictiq, display: Dictiq }
     env:
       ID: ${{ matrix.id }}
       DISPLAY_NAME: ${{ matrix.display }}
