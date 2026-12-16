@@ -10,6 +10,6 @@ github.com/Hardbound-Studio/chocolatey-packages (public on Affan's MCQ, 2026-12-
    manifests in `winget-source\`, so Chocolatey and winget always point at the same signed installer.
    Edit the generator, not a package by hand.
 3. Pushing a package version (`choco push`) is outward-facing: P12's sessions do it, never a night run
-   without its baton. The API key is in `C:\dev\secrets\` (the key register, `C:\dev\secrets\README.md`).
+   without its handover row. The API key is in `C:\dev\secrets\` (the key register, `C:\dev\secrets\README.md`).
 4. Pushed nightly by C:\dev\dev-repos-push.ps1. Plain git in this repo; never rewrite history.
 5. The flow it is part of: ESTATE-STANDARD 18.17 (C:\Affan Local Drive\Memory\ESTATE-STANDARD.md).
