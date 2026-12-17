@@ -24,6 +24,7 @@ jobs:
           - { id: issuedoc, display: Issue Doc }
           - { id: notelocal, display: Notelocal }
           - { id: dictiq, display: Dictiq }
+          - { id: capkb, display: CapKB }
     env:
       ID: ${{ matrix.id }}
       DISPLAY_NAME: ${{ matrix.display }}
