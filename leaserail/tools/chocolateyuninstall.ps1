@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 
-$key = Get-UninstallRegistryKey -SoftwareName 'LeaseRail*'
+[array]$key = Get-UninstallRegistryKey -SoftwareName 'LeaseRail*'
 if ($key.Count -eq 1) {
   $key | ForEach-Object {
     $file = ($_.UninstallString -replace '"', '')
