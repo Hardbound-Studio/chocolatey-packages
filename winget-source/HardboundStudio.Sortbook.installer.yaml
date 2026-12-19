@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: HardboundStudio.Sortbook
-PackageVersion: 1.0.13
+PackageVersion: 1.0.14
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -16,7 +16,7 @@ AppsAndFeaturesEntries:
   ProductCode: Sortbook
 Installers:
 - Architecture: x64
-  InstallerUrl: https://sortbook.app/download/Sortbook_1.0.13_x64-setup.exe
-  InstallerSha256: 3753BD22E613DE330746BF49A76599E93D3D7278ACCBFEC758C37218D0D367CA
+  InstallerUrl: https://sortbook.app/download/Sortbook_1.0.14_x64-setup.exe
+  InstallerSha256: C75826AF14A77BEEC61DFB6A2DE9B2F1A09913A15575602A57814ADE8932067E
 ManifestType: installer
 ManifestVersion: 1.28.0
