@@ -26,6 +26,7 @@ jobs:
           - { id: dictiq, display: Dictiq }
           - { id: clipverb, display: Clipverb }
           - { id: leaserail, display: LeaseRail }
+          - { id: capkb, display: CapKB }
     env:
       ID: ${{ matrix.id }}
       DISPLAY_NAME: ${{ matrix.display }}

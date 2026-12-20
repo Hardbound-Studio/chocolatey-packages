@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 
-$key = Get-UninstallRegistryKey -SoftwareName 'CapKB*'
+[array]$key = Get-UninstallRegistryKey -SoftwareName 'CapKB*'
 if ($key.Count -eq 1) {
   $key | ForEach-Object {
     $file = ($_.UninstallString -replace '"', '')
