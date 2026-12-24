@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: HardboundStudio.Reopen
-PackageVersion: 0.2.25
+PackageVersion: 0.2.26
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -16,7 +16,7 @@ AppsAndFeaturesEntries:
   ProductCode: Reopen
 Installers:
 - Architecture: x64
-  InstallerUrl: https://downloads.reopenpdf.app/windows/0.2.25-38a6889/Reopen_0.2.25_x64-setup.exe
-  InstallerSha256: BE0142BE5966BE48A092FAE29462A7FE43AB88C84C4574D2C15119EB2C8AC296
+  InstallerUrl: https://downloads.reopenpdf.app/windows/0.2.26-e059b36/Reopen_0.2.26_x64-setup.exe
+  InstallerSha256: 999F1D457C323CF5AE0A778A51679F19A65482D5053C8597CBAB5EE9A26BBFB5
 ManifestType: installer
 ManifestVersion: 1.28.0
