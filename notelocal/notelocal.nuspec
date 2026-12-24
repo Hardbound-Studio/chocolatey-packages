@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>notelocal</id>
-    <version>0.1.26</version>
+    <version>0.1.27</version>
     <packageSourceUrl>https://github.com/Hardbound-Studio/chocolatey-packages/tree/main/notelocal</packageSourceUrl>
     <owners>hardboundstudio</owners>
     <title>Notelocal</title>
