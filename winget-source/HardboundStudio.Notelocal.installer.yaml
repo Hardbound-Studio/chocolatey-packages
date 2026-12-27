@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: HardboundStudio.Notelocal
-PackageVersion: 0.1.27
+PackageVersion: 0.1.28
 InstallerType: nullsoft
 Scope: machine
 InstallModes:
@@ -16,8 +16,8 @@ AppsAndFeaturesEntries:
   ProductCode: Notelocal
 Installers:
 - Architecture: x64
-  InstallerUrl: https://hardboundstudio.com/downloads/notelocal/Notelocal-0.1.27-Setup.exe
-  InstallerSha256: 1CEDF7C9087EA9A4847FDE06CA7F6AF3BB91A5E309017E3259DF36F54A9AD925
+  InstallerUrl: https://hardboundstudio.com/downloads/notelocal/Notelocal-0.1.28-Setup.exe
+  InstallerSha256: 403EE1169E3B790BE5BE37FA9BEE55D1346EE7EA2D1168FCB54164CDFF4174AA
   ElevationRequirement: elevatesSelf
 ManifestType: installer
 ManifestVersion: 1.28.0
