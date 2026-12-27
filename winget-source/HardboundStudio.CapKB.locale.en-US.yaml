@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: HardboundStudio.CapKB
-PackageVersion: 0.7.6
+PackageVersion: 0.7.7
 PackageLocale: en-US
 Publisher: Hardbound Studio
 PublisherUrl: https://hardboundstudio.com/
@@ -14,7 +14,7 @@ PackageUrl: https://capkb.app/
 License: Proprietary
 Copyright: Copyright (c) 2026 Hardbound Studio
 ShortDescription: Compress images in bulk to a kilobyte limit, on your computer.
-Description: CapKB compresses images to a size you set, under 100 KB or a 20 to 50 KB range, at the best quality that fits, one file or a hundred. It reads iPhone HEIC, drops EXIF as it re-encodes, and does the whole job on your PC or Mac, without an account, an upload or a watermark.
+Description: CapKB compresses images to a limit in kilobytes, such as under 100 KB or between 20 and 50 KB, one file or many. It reads iPhone HEIC photos, which on Windows needs Microsoft's HEIF and HEVC extensions. It leaves EXIF data out of the files it writes, and it does not upload your pictures. There is no account and no watermark.
 Moniker: capkb
 Tags:
 - image-compression
